@@ -1,0 +1,24 @@
+From fecc874dad8d4a3c654b5fbca4d0f48466f7deff Mon Sep 17 00:00:00 2001
+From: Rohit Gupta <rohitg.tech@gmail.com>
+Date: Wed, 28 Feb 2018 23:19:46 +0530
+Subject: [PATCH] Add README
+
+---
+ README.rst | 5 +++++
+ 1 file changed, 5 insertions(+)
+ create mode 100644 README.rst
+
+diff --git a/README.rst b/README.rst
+new file mode 100644
+index 0000000..41df059
+--- /dev/null
++++ b/README.rst
+@@ -0,0 +1,5 @@
++.. -*-restructuredtext-*-
++
++ascii-graph
++===========
++
+-- 
+2.34.1
+
